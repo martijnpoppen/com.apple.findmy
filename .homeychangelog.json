@@ -169,5 +169,8 @@
   },
   "1.9.11": {
     "en": "Keep the last known location when iCloud sends none"
+  },
+  "1.9.12": {
+    "en": "FIX: signing in to iCloud failed with a 503 error since Apple changed its sign-in in December | FIX: the app could not start on Homey v12.2.0"
   }
 }
